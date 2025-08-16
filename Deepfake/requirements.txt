@@ -1,0 +1,16 @@
+streamlit
+supabase
+pillow
+numpy
+opencv-python-headless
+librosa
+plotly
+tensorflow-cpu
+scipy
+moviepy
+python-dotenv
+pydub
+matplotlib
+torch
+torchvision
+facenet-pytorch
